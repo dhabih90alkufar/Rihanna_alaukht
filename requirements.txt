@@ -1,0 +1,4 @@
+openai>=1.0.0,<2.0.0
+python-telegram-bot[job-queue]>=21.0,<23.0
+pytz>=2024.1
+hijri-converter>=2.3.1
