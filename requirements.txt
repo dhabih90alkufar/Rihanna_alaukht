@@ -1,0 +1,2 @@
+openai>=1.109.0,<2.0.0
+python-telegram-bot>=22.5,<23.0
